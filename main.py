@@ -2,7 +2,6 @@ import sys
 
 from PyQt6.QtWidgets import (
     QApplication,
-    QButtonGroup,
     QComboBox,
     QGridLayout,
     QLineEdit,

@@ -17,7 +17,8 @@ class ModeloTabla(QAbstractTableModel):
                         return "🪦"
             if not self.tabla[index.row()][3] and index.row() != 0:
                 if index.column() == 3:
-                    return "🧬"
+                    if index.column():
+                        return "🧬"
             return self.tabla[index.row()][index.column()]
         if role == Qt.ItemDataRole.BackgroundRole:
             if self.tabla[index.row()][2] == "Masculino":
